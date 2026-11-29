@@ -1,13 +1,81 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kartys Robotics AI Lab</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-    <script src="app.js"></script>
-  </body>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Kartys Robotics Lab: free, safe, simple lessons for Class 1 to Class 8 on robots, drones, Arduino and Raspberry Pi. No sign-up, no ads, no tracking.">
+  <meta name="theme-color" content="#1d4ed8">
+  <title>Kartys Robotics Lab for Kids | Class 1 to 8</title>
+  <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to lesson</a>
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="Kartys Robotics Lab home">
+      <span class="brand-logo" aria-hidden="true">🤖</span>
+      <span class="brand-text"><strong>Kartys Robotics Lab</strong><small>Class 1 to 8 · Kartys Digital Academy</small></span>
+    </a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">☰ <span>Menu</span></button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="#/">🏠 Home</a>
+      <a href="#/classes">🎒 My Class</a>
+      <a href="#/track/robotics">🤖 Robots</a>
+      <a href="#/track/drone">🚁 Drones</a>
+      <a href="#/track/arduino">💡 Arduino</a>
+      <a href="#/track/pi">🍓 Raspberry Pi</a>
+      <a href="#/maze">🧩 Maze Lab</a>
+      <a href="#/labs">🎮 Play Labs</a>
+      <a href="#/words">📖 Word Book</a>
+      <a href="#/safety">🦺 Safety</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <noscript><div class="card"><h1>Please turn on JavaScript</h1><p>This learning site needs JavaScript to show the lessons and games. Ask a grown-up to help.</p></div></noscript>
+  </main>
+
+  <footer class="footer">
+    <p><strong>Kartys Robotics Lab</strong> by Kartys Digital Academy, CalistaKartys EdTech Private Limited, Nagaland, India.</p>
+    <p>No sign-up. No ads. No tracking. Nothing you type is saved or sent anywhere.</p>
+    <p><a href="#/safety">Safety rules</a> · <a href="#/grown-ups">For parents &amp; teachers</a> · <a href="#/wokwi">Wokwi (13+)</a> · <a href="#/credits">Credits &amp; licences</a></p>
+  </footer>
+
+  <!-- Robo Dost: the site's own helper. It only knows this site's lessons. -->
+  <button class="bot-fab" id="bot-fab" aria-controls="bot" aria-expanded="false" aria-label="Ask Robo Dost, the helper">💬 <span class="long">Ask Robo Dost</span><span class="short">Help</span></button>
+  <section class="bot" id="bot" hidden aria-label="Robo Dost helper chat">
+    <header class="bot-head">
+      <span class="bot-face" aria-hidden="true">🤖</span>
+      <div><strong>Robo Dost</strong><small>I only talk about robots, drones, Arduino, Raspberry Pi and the maze.</small></div>
+      <button class="bot-close" id="bot-close" aria-label="Close chat">✕</button>
+    </header>
+    <div class="bot-log" id="bot-log" aria-live="polite"></div>
+    <div class="bot-chips" id="bot-chips"></div>
+    <form class="bot-form" id="bot-form" autocomplete="off">
+      <label class="sr" for="bot-input">Type your question</label>
+      <input id="bot-input" type="text" maxlength="160" placeholder="Ask me: What is greedy?" autocomplete="off" autocapitalize="sentences" spellcheck="true" enterkeyhint="send">
+      <button type="submit" class="btn btn-blue">Ask</button>
+    </form>
+    <p class="bot-note">Please do not type your name, phone, school or address. I do not save anything.</p>
+  </section>
+
+  <div class="modal" id="leave-modal" hidden role="dialog" aria-modal="true" aria-labelledby="leave-title">
+    <div class="modal-card">
+      <h2 id="leave-title">🧑‍🏫 Ask a grown-up first</h2>
+      <p>This button opens another website: <strong id="leave-host"></strong>. That website has its own rules. Please go there only with a parent or teacher.</p>
+      <div class="row">
+        <button class="btn btn-ghost" id="leave-no">Stay here</button>
+        <a class="btn btn-blue" id="leave-yes" href="#" target="_blank" rel="noopener noreferrer">A grown-up is with me. Open it</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/maze.js"></script>
+  <script src="assets/js/labs.js"></script>
+  <script src="assets/js/chatbot.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
 </html>
