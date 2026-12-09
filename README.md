@@ -47,4 +47,4 @@ python3 -m http.server 8000
 - `assets/js/app.js`: page router and page layouts
 - `vendor/wokwi-elements/`: wokwi-elements 1.9.2 (MIT) with its licence
 
-See `THIRD_PARTY_NOTICES.md` for third-party licences. No open-source licence has been chosen yet for Kartys' own lesson text and code; please ask Kartys Digital Academy before reusing it.
+See `THIRD_PARTY_NOTICES.md` for third-party licences. Kartys' own code is under the MIT licence (see `LICENSE`). Lesson text is free to reuse in classrooms with credit to Kartys Digital Academy. Third-party parts keep their own licences.
